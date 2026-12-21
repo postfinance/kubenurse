@@ -3,7 +3,7 @@ module github.com/postfinance/kubenurse
 go 1.26.0
 
 require (
-	github.com/VictoriaMetrics/metrics v1.45.0
+	github.com/VictoriaMetrics/metrics v1.45.1
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.2
 	k8s.io/apimachinery v0.37.3
